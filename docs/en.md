@@ -116,3 +116,5 @@ Port of
 [python-duco-connectivity](https://github.com/ronaldvdmeer/python-duco-connectivity)
 (Ronald van der Meer, MIT, version 0.18.0), the library of Home Assistant's
 Duco integration. Apache-2.0 license.
+
+Duco and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

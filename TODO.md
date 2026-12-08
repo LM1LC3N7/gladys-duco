@@ -188,6 +188,7 @@ up to date at the end of every milestone.
   store, the core and the forum were checked when the batch was reserved
   (post #275). No Docker on this PC: the image was not built locally. The
   store validator runs at publication (main session).
+- 2026-12-08 — Logo: permitted; no terms, legal or trademark page found on https://www.duco.eu (404 on the usual paths, footer '© DUCO' only); logo = https://www.duco.eu/Areas/Website/Styles/logo-duco.svg (header logo); holder not readable, so 'their respective owner'.
 
 ## Next patch
 

@@ -123,3 +123,5 @@ Portage de
 [python-duco-connectivity](https://github.com/ronaldvdmeer/python-duco-connectivity)
 (Ronald van der Meer, MIT, version 0.18.0), la bibliothèque de l'intégration
 Duco de Home Assistant. Licence Apache-2.0.
+
+Duco et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par leur titulaire.

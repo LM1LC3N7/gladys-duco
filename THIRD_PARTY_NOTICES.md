@@ -62,3 +62,5 @@ decided on that read only; only the known ventilation states the node
 advertises are offered and sent; requests go one at a time, commands first;
 reads are not retried at once (spaced new tries) and commands never; no
 identify switch, no bypass temperature, no Wi-Fi signal or diagnostics.
+
+Duco and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.
